@@ -4,6 +4,10 @@ Para a instalação do Ammit, sugerimos os seguintes passos. Lembramos que todos
 
 O Ammit usa banco de dados MySQL. Desta forma, assumimos que o usuário já tenha uma instância do servidor MySQL em pleno funcionamento no equipamento onde o Ammit será executado. Para demais informações sobre o Mysql, consulte [MySQL Community Server](https://dev.mysql.com/downloads/mysql/). Para a criação do banco de dados, deverá ser importado o arquivo [ammit.sql](https://github.com/sergiohcosta/ammit/blob/master/dist/SQL/ammit.sql)
 
+**Passo 3: Configuração do Compilador C e Pastas Temporárias**
+
+O Ammit requer que o compilador Tiny C Compiler esteja pré-configurado no equipamento onde a solução será executada. Orientamos que o compilador seja baixado em [https://bellard.org/tcc/](https://bellard.org/tcc/) e seja configurado na pasta "c:\tcc". Também para que a compilação de códigos funcione adequadamente, deverá ser criada a pasta "c:\tmp"
+
 **Passo 2: Implementação da aplicação**
 
 Método 1) Efetuar deploy da aplicação no seu servidor web Java, por exemplo, Tomcat. Para tal, poderá ser feito uso do arquivo [ammit.war](https://github.com/sergiohcosta/ammit/blob/master/dist/ammit.war)
